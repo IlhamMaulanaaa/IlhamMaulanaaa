@@ -1,37 +1,40 @@
-# Hello, I'm Ilham Maulana 👋
+# Muhammad Ilham Maulana
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=25&pause=1000&color=36BCF7&center=true&vCenter=true&width=435&lines=Full+Stack+Developer;Backend+Specialist;Open+Source+Contributor;Always+Learning+%F0%9F%93%9A)](https://git.io/typing-svg)
+**Informatics student at UDINUS · Full-stack web developer**
 
-Welcome to my GitHub profile! I'm **Ilham Maulana**, a passionate Full Stack Developer 🚀 with a keen interest in developing scalable and efficient applications. I love to build things that make life easier while continuously learning and growing my skills.
+I contribute to team-built web applications across frontend and backend. My work includes responsive interfaces, REST APIs, authentication and access control, relational databases, automated tests, and deployment workflows.
 
----
+## Selected work
 
-## 💻 Technologies & Tools
-I have hands-on experience with a wide variety of tools and languages:
+### [RuangSetara](https://github.com/Elnathz/RuangSetara)
+An inclusive learning platform with live meetings and a Studio, including speech translation to BISINDO through a 3D avatar. My merged contributions include account APIs and row-level access policies, meeting and LiveKit flows, Studio asset uploads, and deployment fixes.
 
-![PHP](https://img.shields.io/badge/-PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-![Laravel](https://img.shields.io/badge/-Laravel-F55247?style=for-the-badge&logo=laravel&logoColor=white)
-![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Nginx](https://img.shields.io/badge/-Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white)
-![MySQL](https://img.shields.io/badge/-MySQL-00758F?style=for-the-badge&logo=mysql&logoColor=white)
-![Git](https://img.shields.io/badge/-Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+**Stack:** Next.js · TypeScript · Supabase · PostgreSQL · LiveKit · Docker
 
----
+### [Nayowa Batik Papua](https://github.com/zhihab-cor/nayowa-batik-frontend)
+Contributed a responsive frontend redesign for the cultural website and improvements to the Python virtual try-on backend, including inference timing telemetry.
 
-## 🚀 My Latest Projects
-Here are a few projects I've been working on recently:
+[Frontend](https://github.com/zhihab-cor/nayowa-batik-frontend) · [Backend](https://github.com/zhihab-cor/nayowa-batik-backend)
 
-- 🔑 [**Eigentum**](https://github.com/IlhamMaulanaaa/eigentum): A real estate e-commerce platform built with Laravel, including Google authentication and secure role management.
-- 🏫 [**School**](https://github.com/IlhamMaulanaaa/school): A digital attendance application designed to simplify the process for schools, built using eSoftplay's library.
+**Stack:** React · Vite · JavaScript · Python · DensePose
 
----
+### [Dewi Jateng](https://github.com/norelac/dewijateng)
+Contributed role-based access and authentication, village registration, and an LPJ verification queue.
 
-## 🤝 Let's Connect!
-I love to collaborate on projects and learn new things from amazing people. Feel free to reach out to me!
+[Contribution](https://github.com/norelac/dewijateng/pull/18) · **Stack:** TypeScript · Next.js · Supabase
 
-[![LinkedIn](https://img.shields.io/badge/-LinkedIn-blue?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/ilhammaulana22) 
-[![Instagram](https://img.shields.io/badge/-Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/ilhammaulana22_)
+### [Horizon LOMS](https://github.com/aiaja/horizon-loms)
+Contributed interactive chemistry learning features, scientific validation, and mobile interface refinements.
 
----
+[PR #5](https://github.com/aiaja/horizon-loms/pull/5) · [PR #6](https://github.com/aiaja/horizon-loms/pull/6) · [PR #8](https://github.com/aiaja/horizon-loms/pull/8)
 
-"Building the future, one line of code at a time." 💻✨
+## Toolkit
+
+TypeScript · JavaScript · PHP · Python  
+React · Next.js · Laravel · Vite  
+PostgreSQL · Supabase · MySQL  
+Docker · Git · GitHub Actions · Automated testing
+
+## Find me
+
+[LinkedIn](https://www.linkedin.com/in/ilhammaulana22/) · [Repositories and contributions](https://github.com/IlhamMaulanaaa?tab=repositories)
